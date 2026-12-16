@@ -350,7 +350,6 @@ footer {
   .hero {
     min-height: 60vh;
   }
-/* Mobile hamburger menu */
 
 .menu-toggle {
     display: none;
@@ -359,13 +358,15 @@ footer {
 @media screen and (max-width: 768px) {
     .menu-toggle {
         display: block;
-        position: absolute;
+        position: fixed;
         top: 20px;
         right: 20px;
-        background: none;
+        background: transparent;
         border: none;
+        outline: none;
+        padding: 0;
         color: #00ff9c;
-        font-size: 28px;
+        font-size: 30px;
         cursor: pointer;
     }
 }
