@@ -350,4 +350,23 @@ footer {
   .hero {
     min-height: 60vh;
   }
+/* Mobile hamburger menu */
+
+.menu-toggle {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: none;
+        border: none;
+        color: #00ff9c;
+        font-size: 28px;
+        cursor: pointer;
+    }
+}
 }
