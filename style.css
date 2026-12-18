@@ -351,23 +351,4 @@ footer {
     min-height: 60vh;
   }
 
-.menu-toggle {
-    display: none;
-}
-
-@media screen and (max-width: 768px) {
-    .menu-toggle {
-        display: block;
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        background: transparent;
-        border: none;
-        outline: none;
-        padding: 0;
-        color: #00ff9c;
-        font-size: 30px;
-        cursor: pointer;
-    }
-}
 }
